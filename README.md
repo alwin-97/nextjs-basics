@@ -14,8 +14,8 @@ Inorder to work for the project, move to the present working directory in the te
 
 ----
 
-| Day | Topic |
-|----|----|
-| 1 | Installing and discussion on the project folder structure |
-| 2 | Routing (File System based routing, ref. app folder) <br> - File based routes (folder and page.js) <br> - Nested Routes (Folder inside folder in the app folder with page.js ref. task-list folder in app) <br> - Dynamic Routes (ref. products folder in app) <br> - Nested Dynamic Routes (refer reviews folder in products folder)  <br> - 404 Page not found error |
-| | |
+| Day | Topic | Task |
+|----|----|----|
+| 1 | Installing and discussion on the project folder structure | |
+| 2 | Routing (File System based routing, ref. app folder) <br> - File based routes (folder and page.js) <br> - Nested Routes (Folder inside folder in the app folder with page.js ref. task-list folder in app) <br> - Dynamic Routes (ref. products folder in app) <br> - Nested Dynamic Routes (refer reviews folder in products folder)  <br> - 404 Page not found error |![alt text](./docimages/task1.png)  |
+| | | |
