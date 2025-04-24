@@ -1,3 +1,9 @@
+export const metadata = {
+    title: 'About | My App',
+    description: 'This is the about page of my app',
+};
+// static metadata
+
 export default function About() {
     return (
         <div>
