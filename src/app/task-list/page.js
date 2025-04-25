@@ -1,4 +1,11 @@
-export default function TaskList(){
+export default async function TaskList(){
+
+    await new Promise(resolve =>{
+        setTimeout(() => {
+            resolve("Intentionally delayed");
+        }, 2000);
+    })
+
     return (
         <div>
             <h1>Task List</h1>
